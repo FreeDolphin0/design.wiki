@@ -1,1 +1,11 @@
-Welcome to the design wiki!
+- 💼 [ContaCrypto](https://www.contacrypto.io/) offers a cryptocurrency accounting software that simplifies and automates the process for businesses of all sizes.
+- 🔗 The software provides an extension for Xero, a popular accounting software, to seamlessly import cryptocurrency transactions from various exchanges and wallets.
+- 📊 ContaCrypto's extension enables businesses to automatically calculate profits and losses on each transaction and customize their transaction categorization for easy reconciliation and accurate financial reporting.
+- 🏦 It also provides custom connections to popular exchanges and blockchains for streamlined data import, making crypto accounting easier to understand.
+- 💻 Developed by expert accountants, ContaCrypto's interface is user-friendly and intuitive for those familiar with Xero.
+- 💰 The software takes care of manual reconciliations and once synced with Xero, data can be correctly assigned for tax reporting purposes.
+- 👥 They're currently inviting users to join their Beta Program to try the accounting software extension for Xero.
+- 📞 ContaCrypto offers customer support for any questions or assistance needed.
+- 📚 The company also shares useful insights and guides related to crypto accounting on its blog, including topics like crypto staking and tax guidelines in different countries.
+- 📍 ContaCrypto is based in London, UK.
+
