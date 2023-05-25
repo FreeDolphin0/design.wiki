@@ -1,0 +1,11 @@
+Welcome to the design wiki!
+- 🏥 A unique US healthcare provider that focuses on integrative primary care solutions and adopts a patient-centric approach to revolutionize healthcare.
+- 💡 They developed a new approach by partnering with Moonshot, with a major focus on ideating an interactive Care Plan that is relevant, feasible, and scalable.
+- 🚀 Aimed to offer an exceptional patient experience that goes beyond a typical clinic visit and helps patients seamlessly navigate their treatments.
+- 🛠 To realize their vision, The Lanby partnered with a software development team to understand the technical needs and scrutinize market solutions to ensure they were building the most beneficial product.
+- 🗺 The project focused on thorough joint [Discovery Consultancy](https://www.moonshot.partners/case-studies/product-discovery-the-lanbys-primary-healthcare-innovation) of the main patient journey through workshops and interviews, aiming to understand the patients' goals, pains, and gains.
+- 💻 The team simultaneously analyzed technological alternatives in the market to deliver the product vision while ensuring compliance with government rules like HIPAA.
+- 📋 Moonshot developed a comprehensive vision for the digital platform, including main flows for an efficient interactive Care Plan and the necessary building blocks.
+- 🔟 Within the product vision, ten guiding tenets and eight principles were defined to ensure a great patient experience and a built-right digital ecosystem.
+- 🤝 The partnership with Moonshot proved to be a starting point, allowing the company to define foundational principles and vision for its digital ecosystem.
+- 🎯 They relied on Moonshot as a trusted product development and tech advisor with hands-on experience in defining the best alternatives to achieve their product vision. 
