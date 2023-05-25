@@ -1,0 +1,2 @@
+The software takes care of manual reconciliations and once synced with Xero, data can be correctly assigned for tax reporting purposes.
+👥 They're currently inviting users to join their Beta Program to try the [accounting software extension for Xero](https://www.contacrypto.io/).
